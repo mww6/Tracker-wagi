@@ -1,7 +1,7 @@
 # Tracker-wagi
 Aplikacja okienkowa w Pythonie do zapisywania wagi i śledzenia jej zmian w czasie, w pastelowo-fioletowym stylu.
 
-Funkcje
+# Funkcje
 
 -zapis wagi z dzisiejszą datą (ponowny zapis tego samego dnia zastępuje wpis)
 
